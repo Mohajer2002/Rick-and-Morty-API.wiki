@@ -9,12 +9,11 @@
 
 
 ### Website features:
- 1. Showing hotel details based on your information
- 2. Showing the location
- 3. Add location to bookmark
- 4. Login
- 5. Bookmark list
- 6. Simple user interface
+ 1. Showing caracter details based on your search
+ 2. Show episodes
+ 3. Sort
+ 4. Add character to favorite list
+ 5. Simple user interface
 
 
 # Preview
