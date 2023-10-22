@@ -1,4 +1,4 @@
-# Hotel reservation website
+# Rick and Morty API
 
 ### Made with:
  1. HTML5
